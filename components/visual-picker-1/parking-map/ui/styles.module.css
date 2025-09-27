@@ -1,0 +1,27 @@
+.content {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.content svg {
+  width: 100%;
+  height: 100%;
+}
+
+.lotLabel {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  user-select: none;
+  pointer-events: none;
+  color: var(--grey-950);
+  text-align: center;
+
+  /* H4 mob */
+  font-family: 'din2014Regular';
+  font-size: var(--rem-desktop-1440-in-12px);
+  font-style: normal;
+  font-weight: 500;
+}

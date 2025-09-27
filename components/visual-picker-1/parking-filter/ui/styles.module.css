@@ -1,0 +1,26 @@
+.container {
+  width: 100%;
+  height: 100%;
+  padding: var(--rem-desktop-1440-in-28px) var(--rem-desktop-1440-in-30px) var(--rem-desktop-1440-in-28px)
+    var(--rem-desktop-1440-in-81px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  background: var(--greyWhite);
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: var(--rem-desktop-1440-in-14px);
+}
+
+.quantityLabel {
+  color: var(--grey-950);
+  font-family: 'din2014Regular';
+  font-size: var(--rem-desktop-1440-in-12px);
+  font-style: normal;
+  font-weight: 400;
+}
